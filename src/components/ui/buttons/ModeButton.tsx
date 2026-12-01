@@ -14,7 +14,7 @@ export default function ModeButton() {
 
     return (
         <HeaderButton className="aspect-square" label={isLight ? 'ariaSwitchToDark' : 'ariaSwitchToLight'} onClick={() => setMode(isLight ? 'dark' : 'light')}>
-            <Icon className='size-2/5' />
+            <Icon className='size-45/100' />
         </HeaderButton>
     )
 }
