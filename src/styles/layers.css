@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+@theme {
+    --color-zinc-150: #ececee;
+    --color-zinc-350: #b5b5bc;
+    --color-zinc-450: #898992;
+    --color-zinc-650: #494951;
+}
+
 @custom-variant dark (&:where([theme=dark], [theme=dark] *));
 
 @tailwind utilities;
@@ -22,12 +29,17 @@
     @apply transition-all duration-200 ease-in-out text-zinc-500 group-hover:text-zinc-700 dark:text-zinc-300 dark:group-hover:text-zinc-100;
 }
 
+
 @utility text-action-alternative {
     @apply cursor-pointer transition-all duration-200 ease-in-out text-zinc-100 hover:text-white
 }
 
 @utility text-action-alternative-group {
     @apply cursor-pointer transition-all duration-200 ease-in-out text-zinc-100 group-hover:text-white
+}
+
+@utility text-action-subtle {
+    @apply cursor-pointer transition-all duration-200 ease-in-out text-zinc-400 hover:text-zinc-600 dark:text-zinc-400 dark:hover:text-zinc-200;
 }
 
 @utility text-action-secondary {
@@ -44,6 +56,22 @@
 
 @utility text-action-icon {
     @apply cursor-pointer transition-all duration-200 ease-in-out text-zinc-300 hover:text-zinc-100
+}
+
+@utility text-action-muted {
+    @apply cursor-pointer transition-all duration-200 ease-in-out text-zinc-450 hover:text-zinc-650 active:text-zinc-650 dark:text-zinc-350 dark:hover:text-zinc-150 dark:active:text-zinc-150;
+}
+
+/*@ts-ignore*/
+
+@utility leading-min {
+    line-height: 1;
+    text-box: trim-both cap alphabetic;
+}
+
+@utility leading-min-text {
+    line-height: 1;
+    text-box: trim-both cap text;
 }
 
 /* badges */
@@ -73,7 +101,7 @@
 }
 
 @utility bg-layout {
-    @apply bg-white/55 dark:bg-black/55
+    @apply bg-white/55 dark:bg-[#080808]/55;
 }
 
 @utility bg-alternative {

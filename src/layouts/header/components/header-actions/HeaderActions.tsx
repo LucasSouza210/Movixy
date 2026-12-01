@@ -12,12 +12,14 @@ export default function HeaderActions() {
     const { session } = useAuth()
 
     return (
-        <div className="w-full h-full flex items-center justify-end lg:justify-between gap-4 sm:gap-4.5 md:gap-5 lg:gap-3.5 xl:gap-4.25 2xl:gap-5">
+        <div className="w-full h-full flex items-center justify-end lg:justify-between gap-4 sm:gap-4.5 md:gap-5 lg:gap-6">
             <HeaderNav />
             <HeaderSearchWrapper />
             <div className="lg:h-full hidden lg:flex items-center lg:gap-3 xl:gap-3.5 2xl:gap-4">
-                <LangButton />
-                <ModeButton />
+                <div className="flex items-center lg:gap-2 xl:gap-2.25 2xl:gap-2.5">
+                    <LangButton />
+                    <ModeButton />
+                </div>
                 {
                     session ?
                         <Avatar />
