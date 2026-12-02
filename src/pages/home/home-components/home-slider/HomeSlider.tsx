@@ -125,9 +125,9 @@ export default function HomeSlider() {
     }, [lang])
 
     return (
-        loading ? <Skeleton className="w-full aspect-2/3 lg:aspect-video rounded-[40px] sm:rounded-[46px] md:rounded-[52px] lg:rounded-4xl xl:rounded-[36px] 2xl:rounded-[40px] skeleton" />
+        loading ? <Skeleton className="w-full aspect-2/3 lg:aspect-video rounded-4xl sm:rounded-[37px] md:rounded-[42px] lg:rounded-3xl xl:rounded-[30px] 2xl:rounded-[36px] skeleton" />
             :
-            <div className="w-full aspect-2/3 lg:aspect-video flex relative rounded-[40px] sm:rounded-[46px] md:rounded-[52px] lg:rounded-4xl xl:rounded-[36px] 2xl:rounded-[40px] overflow-hidden border border-default">
+            <div className="w-full aspect-2/3 lg:aspect-video flex relative rounded-4xl sm:rounded-[37px] md:rounded-[42px] lg:rounded-3xl xl:rounded-[30px] 2xl:rounded-[36px] overflow-hidden border border-default">
                 <div onTransitionEnd={handleTransitionEnd} className="size-full flex" style={{ transform: `translateX(-${currentIndex * 100}%)`, transition: transition ? 'transform 500ms ease-in-out' : 'none' }}>
                     {
                         extendedMovies.map((movie, index) => (

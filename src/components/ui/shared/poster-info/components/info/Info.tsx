@@ -19,14 +19,14 @@ export default function Info({ title, average, release }: { title: string | unde
             type: 'rate'
         },
         {
-            content: formatDate(release) ?? line('noReleaseDate'),
+            content: formatDate(release, {short: true}) ?? line('noReleaseDate'),
             icon: FaCalendar,
             type: 'release'
         }
     ]
 
     return (
-        <div className="flex flex-col gap-2 sm:gap-2.5 md:gap-3 lg:gap-2 xl:gap-2.5 2xl:gap-3">
+        <div className="w-fit flex flex-col gap-3 sm:gap-3.25 md:gap-3.5 lg:gap-2.5 xl:gap-3 2xl:gap-3.5">
             <Title title={title} />
             <PosterMeta info={info} />
         </div>

@@ -27,7 +27,7 @@ export default function TrailerLink({ id, type }: { id: number | undefined, type
     }, [id])
 
     return (
-        <a className={`w-fit h-12 sm:h-14 md:h-16 lg:h-10 xl:h-12 2xl:h-14 flex items-center justify-center gap-1.5 sm:gap-1.75 md:gap-2 lg:gap-1.5 xl:gap-1.75 2xl:gap-2 rounded-[10px] sm:rounded-xl md:rounded-[14px] lg:rounded-lg xl:rounded-[11px] 2xl:rounded-xl font-medium text-sm sm:text-base md:text-lg lg:text-xs xl:text-sm 2xl:text-base tracking-wider leading-none px-6 sm:px-7 md:px-8 lg:px-5 xl:px-6 2xl:px-7 transition-all duration-300 ease-in-out bg-orange-500 text-white ${url ? 'cursor-pointer hover:bg-orange-600' : 'cursor-not-allowed'}`} href={url ?? ''} target="_blank" rel="noopener noreferrer">
+        <a className={`w-fit h-12 sm:h-14 md:h-16 lg:h-9 xl:h-11 2xl:h-13 flex items-center justify-center gap-1.5 sm:gap-1.75 md:gap-2 lg:gap-1.5 xl:gap-1.75 2xl:gap-2 px-4 sm:px-5 md:px-6 lg:px-3 xl:px-3.75 2xl:px-4.5 rounded-[10px] sm:rounded-[11px] md:rounded-xl lg:rounded-[7px] xl:rounded-[9px] 2xl:rounded-[11px] font-medium text-sm sm:text-base md:text-lg lg:text-xs xl:text-sm 2xl:text-base tracking-wider leading-none ${url ? 'action-brand text-action-alternative' : 'bg-orange-500 text-zinc-100'}`} href={url ?? ''} target="_blank" rel="noopener noreferrer">
             {line(url ? 'sliderTrailer' : 'trailerUnavailable')}
             <Icon className="size-3 sm:size-3.5 md:size-4 lg:size-2.5 xl:size-3 2xl:size-3.5" />
         </a>

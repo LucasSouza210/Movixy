@@ -89,9 +89,9 @@ export const Translations = {
             es: 'En cartelera'
         },
         sliderTrailer: {
-            pt: 'Assistir trailer',
+            pt: 'Assistir Trailer',
             en: 'Watch Trailer',
-            es: 'Ver tráiler'
+            es: 'Ver Tráiler'
         },
         trendingMovies: {
             pt: 'Filmes em Alta',
