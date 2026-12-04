@@ -5,7 +5,7 @@ import ChoiceCard from "../../../../../../cards/choice-card/ChoiceCard"
 import ChoiceCardSkeleton from "../../../../../../cards/choice-card/ChoiceCardSkeleton"
 import LimitedGridScroll from "../../../../../../scrolls/LimitedRowsScroll"
 
-const gapPerBreakpoint = [5, 6, 7, 4, 4.5, 5]
+const gapPerBreakpoint = [4, 4.5, 5, 3, 3.5, 4]
 const rowsPerView = [2, 2, 2, 2]
 const columnsPerView = [1]
 
@@ -59,7 +59,7 @@ export default function OptionsList({ item, lists, onSelectionChange }: { item: 
     }, [selected, original, onSelectionChange])
 
     return (
-        <LimitedGridScroll className="w-full" rowsPerView={rowsPerView} columnsPerView={columnsPerView} gapPerBreakpoint={gapPerBreakpoint}>
+        <LimitedGridScroll className="w-full lg:mt-0.5 xl:mt-0.75 2xl:mt-1" rowsPerView={rowsPerView} columnsPerView={columnsPerView} gapPerBreakpoint={gapPerBreakpoint}>
             {
                 loading ?
                     Array.from({ length: 3 }).map((_, index) => <ChoiceCardSkeleton key={index} />)
