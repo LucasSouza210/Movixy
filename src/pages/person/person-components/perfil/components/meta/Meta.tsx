@@ -26,9 +26,9 @@ export default function Meta({ list, mobile, loading }: { list: PersonCredits["c
     ]
 
     return (
-        loading ? <MetaSkeleton />
+        loading ? <MetaSkeleton mobile={mobile}/>
             :
-            <div className={`items-center gap-2.5 sm:gap-3 md:gap-3.5 lg:gap-2 xl:gap-2.5 2xl:gap-3 flex-wrap ${mobile ? 'flex lg:hidden' : 'hidden lg:flex'}`}>
+            <div className={`items-center gap-2 sm:gap-2.5 md:gap-3 lg:gap-2 xl:gap-2.25 2xl:gap-2.5 flex-wrap ${mobile ? 'flex lg:hidden' : 'hidden lg:flex'}`}>
                 <Like />
                 {
                     info.map((i, index) => (

@@ -8,7 +8,7 @@ const itemsPerView = [2, 2, 2, 3]
 const gapPerBreakpoint = [5, 6, 7, 4, 5, 6]
 const scrollBarHeight = [2, 2.5, 3, 1.75, 2, 2.25]
 
-export default function PersonTopCredits({ credits, loading }: { credits: PersonCredit[], loading: boolean }) {
+export default function Credits({ credits, loading }: { credits: PersonCredit[], loading: boolean }) {
 
     const items = loading ? Array.from({ length: 3 }) : getTopCredits(credits, 10)
 

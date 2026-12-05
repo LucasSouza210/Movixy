@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react"
 import { useTranslate } from "../../../../../translations/Translations"
 
-export default function BiographyContent({ biography }: { biography: string | undefined }) {
+export default function Bio({ biography }: { biography: string | undefined }) {
 
     const { line } = useTranslate()
 

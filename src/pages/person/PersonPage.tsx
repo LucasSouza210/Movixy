@@ -72,9 +72,11 @@ export default function PersonPage() {
         <PageContainer>
             <div className="size-full lg:max-h-full flex flex-col lg:flex-row gap-7 sm:gap-8 md:gap-9 lg:gap-10 xl:gap-11 2xl:gap-12 lg:relative">
                 <Perfil person={person} credits={filteredCredits} loading={loading} />
-                <div className="lg:w-full lg:min-w-0 flex flex-col gap-7 sm:gap-8 md:gap-9 lg:gap-6 xl:gap-7 2xl:gap-8">
-                    <Biography person={person} credits={filteredCredits} loading={loading} />
-                    <KnownFor credits={filteredCredits} loading={loading} />
+                <div className="lg:w-full lg:min-w-0 flex flex-col gap-7 sm:gap-8 md:gap-9 lg:gap-6 xl:gap-7 2xl:gap-8 lg:pt-2 xl:pt-3 2xl:pt-4">
+                    <div className="lg:min-w-0 flex flex-col gap-5 sm:gap-5.5 md:gap-6 lg:gap-4.5 xl:gap-5.5 2xl:gap-6.5">
+                        <Biography person={person} credits={filteredCredits} loading={loading} />
+                        <KnownFor credits={filteredCredits} loading={loading} />
+                    </div>
                     <ProjectsWrapper projects={filteredCredits} loading={loading} />
                 </div>
             </div>

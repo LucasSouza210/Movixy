@@ -48,7 +48,7 @@ export default function Like() {
     }, [personId])
 
     return (
-        <button className={`size-8 sm:size-10 md:size-12 lg:size-8 xl:size-9 2xl:size-10 flex items-center justify-center group rounded-full border ${id ? 'action-default border-action' : 'cursor-not-allowed bg-default border-default'}`} aria-label={line('ariaLike')} onClick={() => handleToggle()}>
+        <button className={`size-8.5 sm:size-10 md:size-11.5 lg:size-7.5 xl:size-8.75 2xl:size-10 flex items-center justify-center group rounded-full border ${id ? 'action-default border-action' : 'cursor-not-allowed bg-default border-default'}`} aria-label={line('ariaLike')} onClick={() => handleToggle()}>
             <Icon className={`size-1/2 ${!liked ? `fill-zinc-400 ${id && 'group-hover:fill-orange-500'}` : 'fill-orange-500'}`} />
         </button>
     )

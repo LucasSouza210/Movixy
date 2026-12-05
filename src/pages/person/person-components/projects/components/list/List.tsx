@@ -8,7 +8,7 @@ import LimitedRowsScroll from "../../../../../../components/ui/scrolls/LimitedRo
 
 const columnsPerView = [1, 1, 1, 2]
 const rowsPerView = [3, 3, 3, 3]
-const gapPerBreakpoint = [4, 5, 6, 3, 4, 5]
+const gapPerBreakpoint = [4, 5, 6, 3, 3.75, 4.5]
 
 export default function List({ projects, loading }: { projects: PersonCredit[], loading: boolean }) {
 

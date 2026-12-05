@@ -3,7 +3,7 @@ import ProjectCardSkeleton from "../../../../../../components/ui/cards/project-c
 
 const columnsPerView = [1, 1, 1, 2]
 const rowsPerView = [3, 3, 3, 3]
-const gapPerBreakpoint = [4, 5, 6, 3, 4, 5]
+const gapPerBreakpoint = [4, 5, 6, 3, 3.75, 4.5]
 
 export default function ListSkeleton() {
     return (

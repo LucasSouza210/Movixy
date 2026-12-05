@@ -1,4 +1,4 @@
-export default function BiographyContentSkeleton() {
+export default function BioSkeleton() {
     return (
         <div className="w-full flex flex-col gap-2.5 sm:gap-2.75 md:gap-3 lg:gap-2 xl:gap-2.25 2xl:gap-2.5 mt-1 sm:mt-1.5 md:mt-2 lg:mt-1.5 xl:mt-1.75 2xl:mt-2">
             <span className="w-full aspect-8/1 lg:aspect-12/1 rounded-[10px] sm:rounded-xl md:rounded-[14px] lg:rounded-[10px] xl:rounded-[11px] 2xl:rounded-xl skeleton" />
