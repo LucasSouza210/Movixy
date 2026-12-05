@@ -14,7 +14,7 @@ export default function Banner({ bannerSrc }: { bannerSrc: string | null }) {
                 src ?
                     <img src={src} alt={line('profileBanner')} decoding="async" draggable={false} onError={onError} className="size-full object-cover" />
                     :
-                    <LuImageOff className="size-2/9 text-default" />
+                    <LuImageOff className="size-2/9 text-zinc-400" />
             }
         </div>
     )
