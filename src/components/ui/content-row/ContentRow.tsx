@@ -72,7 +72,7 @@ export default function ContentRow({ className, listStyle = 'default', children,
     }, [])
 
     return (
-        <div className={`${className ?? 'w-full flex flex-col gap-6 sm:gap-7 md:gap-8 lg:gap-5 xl:gap-6 2xl:gap-7'}`}>
+        <div className={`${className ?? 'w-full flex flex-col gap-6 sm:gap-6.75 md:gap-7.5 lg:gap-4.5 xl:gap-5.5 2xl:gap-6.5'}`}>
             {
                 children ??
                 <Title title={title} />
