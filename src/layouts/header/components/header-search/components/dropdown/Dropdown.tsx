@@ -16,7 +16,7 @@ type Suggestions = {
     items: SearchContent[]
 }
 
-export default function HeaderSearchDropdown({ open }: { open: boolean }) {
+export default function Dropdown({ open }: { open: boolean }) {
 
     const { search, loading, setLoading } = useContext(HeaderSearchContexts)!
 
@@ -95,7 +95,7 @@ export default function HeaderSearchDropdown({ open }: { open: boolean }) {
         <AnimatePresence>
             {
                 open &&
-                <motion.div initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: 0.1 }} className={`w-6/5 sm:w-full flex border border-default rounded-[26px] sm:rounded-[29px] md:rounded-4xl lg:rounded-3xl xl:rounded-[28px] 2xl:rounded-4xl absolute z-40 top-9/10 overflow-hidden backdrop-blur-2xl bg-zinc-100 dark:bg-zinc-950`}>
+                <motion.div initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: 0.1 }} className={`w-6/5 sm:w-full flex border rounded-[26px] sm:rounded-[29px] md:rounded-4xl lg:rounded-3xl xl:rounded-[27px] 2xl:rounded-[30px] absolute z-40 top-95/100 overflow-hidden backdrop-blur-2xl bg-page border-default`}>
                     <div className="w-full flex bg-white/55 dark:bg-black/55">
                         {
                             firstLoading ?

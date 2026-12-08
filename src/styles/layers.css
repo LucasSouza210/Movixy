@@ -120,6 +120,10 @@
     @apply bg-zinc-50 dark:bg-[#0c0c0e]
 }
 
+@utility bg-page {
+    @apply bg-zinc-100 dark:bg-zinc-950
+}
+
 /* Borders */
 
 @utility border-default {

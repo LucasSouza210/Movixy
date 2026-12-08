@@ -1,8 +1,8 @@
 import { useContext, useEffect } from "react";
 import HeaderSearchProvider, { HeaderSearchContexts } from "../../../../contexts/HeaderSearchProvider";
-import HeaderSearchField from "./components/search-field/HeaderSearchField";
+import SearchField from "./components/search-field/SearchField";
 import useClickOutside from "../../../../hooks/ui/useClickOutside";
-import HeaderSearchDropdown from "./components/header-search-dropdown/HeaderSearchDropdown";
+import Dropdown from "./components/dropdown/Dropdown";
 
 function HeaderSearchWrapper() {
     return (
@@ -27,8 +27,8 @@ function HeaderSearch() {
     return (
         <div className="size-full flex justify-center">
             <div className="w-full lg:w-72 xl:w-86 2xl:w-100 flex flex-col justify-center items-center relative" ref={ref}>
-                <HeaderSearchField toggle={(option: 'open' | 'close') => toggle(option)} />
-                <HeaderSearchDropdown open={open} />
+                <SearchField toggle={(option: 'open' | 'close') => toggle(option)} />
+                <Dropdown open={open} />
             </div>
         </div>
     )

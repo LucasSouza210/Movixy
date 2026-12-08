@@ -8,7 +8,7 @@ import SearchCardSkeleton from "../../../../../../../../components/ui/cards/sear
 
 const columnsPerView = [1]
 const rowsPerView = [3, 3, 3, 3]
-const gapPerBreakpoint = [4, 4.5, 5, 4, 4.5, 5]
+const gapPerBreakpoint = [3.5, 4, 4.5, 3, 3.5, 4]
 const skeletonKeys = [0, 1, 2, 3]
 
 type SearchListProps = {
@@ -24,7 +24,7 @@ export default function SearchList({ title, searching, list, refreshing = false 
     const hasResults = list !== null && list.length > 0
 
     return (
-        <div className="size-full flex flex-col gap-5 sm:gap-6 md:gap-7 lg:gap-5 xl:gap-6 2xl:gap-7 p-large bg-zinc-100/40 dark:bg-zinc-900/40">
+        <div className="size-full flex flex-col gap-4 sm:gap-4.5 md:gap-5 lg:gap-3.5 xl:gap-4 2xl:gap-4.5 p-5.5 sm:p-6.25 md:p-7 lg:p-5 xl:p-5.75 2xl:p-6.5 bg-zinc-100/40 dark:bg-zinc-900/40">
             <DropdownTitle title={title} icon={searching ? LuListFilter : LuTrendingUp} />
             {
                 (isLoading || hasResults) &&

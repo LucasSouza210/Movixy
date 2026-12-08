@@ -1,6 +1,6 @@
-import ListLayout from "../search-list/ListLayout"
-import Message from "./components/message/Message"
+import ListLayout from "../search-list/components/ListLayout"
 import Title from "./components/Title"
+import Message from "./components/message/Message"
 
 export default function NoResults() {
     return (

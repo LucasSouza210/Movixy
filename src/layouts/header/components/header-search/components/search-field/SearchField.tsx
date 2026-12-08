@@ -2,9 +2,9 @@ import { useContext } from "react"
 import { HeaderSearchContexts } from "../../../../../../contexts/HeaderSearchProvider"
 import { useTranslate } from "../../../../../../translations/Translations"
 import { IoSearch } from "react-icons/io5";
-import ClearSearchButton from "./ClearSearchButton"
+import ClearSearch from "./components/ClearSearch"
 
-export default function HeaderSearchField({ toggle }: { toggle: (option: 'open' | 'close') => void }) {
+export default function SearchField({ toggle }: { toggle: (option: 'open' | 'close') => void }) {
 
     const { search, setSearch } = useContext(HeaderSearchContexts)!
 
@@ -17,7 +17,7 @@ export default function HeaderSearchField({ toggle }: { toggle: (option: 'open' 
                 search == '' ?
                     <IoSearch className="size-4.5 sm:size-4.75 md:size-5 lg:size-4 xl:size-4.75 2xl:size-5.5 transition-all ease-in-out duration-200 fill-zinc-500 dark:fill-zinc-400" />
                     :
-                    <ClearSearchButton />
+                    <ClearSearch />
             }
         </div>
     )

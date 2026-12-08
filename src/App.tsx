@@ -90,7 +90,7 @@ function App() {
   }, [overlayOpen])
 
   return (
-    <div className="w-full h-dvh flex flex-col bg-zinc-100 dark:bg-zinc-950">
+    <div className="w-full h-dvh flex flex-col bg-page">
       <div className="flex justify-center relative flex-1">
         <Overlay />
         <div className="absolute inset-0">

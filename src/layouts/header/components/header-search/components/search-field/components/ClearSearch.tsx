@@ -1,9 +1,9 @@
 import { useContext } from "react";
-import { HeaderSearchContexts } from "../../../../../../contexts/HeaderSearchProvider";
-import { useTranslate } from "../../../../../../translations/Translations";
+import { HeaderSearchContexts } from "../../../../../../../contexts/HeaderSearchProvider";
+import { useTranslate } from "../../../../../../../translations/Translations";
 import { IoClose } from "react-icons/io5";
 
-export default function ClearSearchButton() {
+export default function ClearSearch() {
 
     const { search, setSearch } = useContext(HeaderSearchContexts)!
 

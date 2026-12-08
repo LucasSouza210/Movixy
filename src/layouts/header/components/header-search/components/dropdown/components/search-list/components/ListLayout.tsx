@@ -1,5 +1,5 @@
-import LimitedRowsScroll from "../../../../../../../../components/ui/scrolls/LimitedRowsScroll";
-import SearchCardSkeleton from "../../../../../../../../components/ui/cards/search-card/SearchCardSkeleton";
+import LimitedRowsScroll from "../../../../../../../../../components/ui/scrolls/LimitedRowsScroll";
+import SearchCardSkeleton from "../../../../../../../../../components/ui/cards/search-card/SearchCardSkeleton";
 
 const columnsPerView = [1]
 const rowsPerView = [3, 3, 3, 3]

@@ -1,5 +1,5 @@
 import { ring } from "ldrs";
-import ListLayout from "./search-list/ListLayout";
+import ListLayout from "./search-list/components/ListLayout";
 
 export default function DropdownLoading() {
 
