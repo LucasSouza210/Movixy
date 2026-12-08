@@ -10,7 +10,7 @@ export async function getList(items: (ContentItem | PersonItem)[], lang: Lang): 
     settled = await Promise.allSettled(results),
     data = settled.map((result, index) => {
       if (result.status === 'rejected') {
-        console.error(`Erro ao buscar item ${items[index].id}:`, result.reason)
+        console.error(`Failed to fetch item ${items[index].id}:`, result.reason)
         return null
       }
 

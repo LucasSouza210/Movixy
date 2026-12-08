@@ -4,7 +4,13 @@ const supabaseUrl = import.meta.env.VITE_SUPABASE_URL
 const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY
 
 if (!supabaseUrl || !supabaseAnonKey) {
-    throw new Error("Variáveis de ambiente do Supabase não configuradas")
+    throw new Error("Missing Supabase environment variables: VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY must be set")
 }
 
 export const supabase = createClient(supabaseUrl, supabaseAnonKey)
+
+if (typeof navigator !== "undefined" && navigator.storage?.persist) {
+    navigator.storage.persist().catch((error) => {
+        console.warn("Could not request persistent storage:", error)
+    })
+}

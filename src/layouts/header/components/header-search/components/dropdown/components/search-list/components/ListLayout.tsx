@@ -5,7 +5,6 @@ const columnsPerView = [1]
 const rowsPerView = [3, 3, 3, 3]
 const gapPerBreakpoint = [4, 4.5, 5, 4, 4.5, 5]
 
-
 export default function ListLayout() {
     return (
         <div className="w-full invisible pointer-events-none aria-hidden:true">
