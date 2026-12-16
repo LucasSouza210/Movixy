@@ -12,7 +12,7 @@ export default function Genres({ genres, loading }: { genres: Genre[] | undefine
     return (
         loading ? <GenresSkeleton />
             :
-            <div className="flex items-center flex-wrap gap-3 sm:gap-3.5 md:gap-4 lg:gap-2.5 xl:gap-3 2xl:gap-3.5">
+            <div className="flex items-center flex-wrap gap-2.5 sm:gap-3 md:gap-3.5 lg:gap-1.75 xl:gap-2.25 2xl:gap-2.75">
                 {
                     genres?.slice(0, 3).map((i, index) => (
                         <Badge genre={i} icon={getIcon(i.id)} key={index} />

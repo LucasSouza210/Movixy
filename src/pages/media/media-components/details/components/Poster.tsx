@@ -7,9 +7,9 @@ export default function Poster({ path, title, desktop, loading }: { path: string
     const { getImageAlt } = useImageAlt()
 
     return (
-        loading ? <Skeleton className="aspect-2/3 lg:w-3/10 h-full lg:h-auto rounded-xl sm:rounded-[14px] md:rounded-2xl lg:rounded-3xl xl:rounded-[28px] 2xl:rounded-4xl shrink-0" />
+        loading ? <Skeleton className="aspect-2/3 lg:w-3/10 h-full lg:h-auto rounded-xl sm:rounded-[15px] md:rounded-[18px] lg:rounded-3xl xl:rounded-[28px] 2xl:rounded-4xl shrink-0" />
             :
-            <div className={`aspect-2/3 lg:w-3/10 h-full lg:h-fit items-center justify-center rounded-xl sm:rounded-[14px] md:rounded-2xl lg:rounded-3xl xl:rounded-[28px] 2xl:rounded-4xl overflow-hidden shrink-0 border lg:bg-default lg:border-default bg-zinc-900/50 border-zinc-700/50 ${desktop ? 'hidden lg:flex' : 'flex'}`}>
+            <div className={`aspect-2/3 lg:w-3/10 h-full lg:h-fit items-center justify-center rounded-xl sm:rounded-[15px] md:rounded-[18px] lg:rounded-3xl xl:rounded-[28px] 2xl:rounded-4xl overflow-hidden shrink-0 border lg:bg-default lg:border-default bg-zinc-900/50 border-zinc-700/50 ${desktop ? 'hidden lg:flex' : 'flex'}`}>
                 {
                     path ?
                         <img src={`https://image.tmdb.org/t/p/original${path}`} alt={getImageAlt(title, 'poster')} className="size-full object-cover" />

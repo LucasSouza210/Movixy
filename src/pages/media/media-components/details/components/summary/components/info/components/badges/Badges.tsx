@@ -45,7 +45,7 @@ export default function Badges({ media, loading }: { media: MediaDetails | null,
     return (
         loading ? <BadgesSkeleton />
             :
-            <div className="flex items-center gap-2 sm:gap-2.5 md:gap-3 lg:gap-2 xl:gap-2.5 2xl:gap-3 flex-wrap">
+            <div className="flex items-center gap-1.75 sm:gap-2.25 md:gap-2.75 lg:gap-1.75 xl:gap-2 2xl:gap-2.25 flex-wrap">
                 {
                     badges.map((i, index) => (
                         <Badge icon={i.icon} text={i.content} square={i.square} isRating={i.isRating} key={index} />
