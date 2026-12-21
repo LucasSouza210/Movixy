@@ -13,8 +13,8 @@ export default function ModeButton() {
     const Icon = isLight ? FaRegSun : FaRegMoon
 
     return (
-        <HeaderButton className="aspect-square" label={isLight ? 'ariaSwitchToDark' : 'ariaSwitchToLight'} onClick={() => setMode(isLight ? 'dark' : 'light')}>
-            <Icon className='size-45/100' />
+        <HeaderButton className="aspect-square lg:aspect-auto" label={isLight ? 'ariaSwitchToDark' : 'ariaSwitchToLight'} onClick={() => setMode(isLight ? 'dark' : 'light')}>
+            <Icon className='size-45/100 lg:size-4.5 xl:size-5 2xl:size-5.5' />
         </HeaderButton>
     )
 }
