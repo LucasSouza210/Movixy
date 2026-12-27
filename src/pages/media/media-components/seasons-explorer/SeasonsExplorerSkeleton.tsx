@@ -1,5 +1,5 @@
 import Skeleton from "../../../../components/ui/Skeleton";
-import RatingBadge from "../../../../components/ui/shared/rating-panel/components/RatingBadge";
+import RatingBadge from "../../../../components/ui/shared/rating-panel/components/Badge";
 
 const overviewPlaceholder = "Only for UI ".repeat(20)
 

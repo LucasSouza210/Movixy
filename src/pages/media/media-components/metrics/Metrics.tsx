@@ -52,7 +52,7 @@ export default function Metrics({ media, mediaType, loading }: { media: Media | 
     ]
 
     return (
-        <div className="w-full grid lg:grid-cols-3 auto-rows-auto gap-5 sm:gap-5.5 md:gap-6 lg:gap-4 xl:gap-5 2xl:gap-6">
+        <div className="w-full grid lg:grid-cols-3 auto-rows-auto gap-4 sm:gap-4.5 md:gap-5 lg:gap-3 xl:gap-3.5 2xl:gap-4">
             {
                 loading ?
                     Array.from({ length: 3 }).map((_, index) => (<MetricCardSkeleton key={index} />))

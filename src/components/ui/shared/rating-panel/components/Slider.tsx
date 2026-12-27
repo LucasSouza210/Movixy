@@ -1,6 +1,6 @@
 import { useRef, useState, type ChangeEvent, type KeyboardEvent, type SyntheticEvent } from "react"
 
-type RatingSliderProps = {
+type SliderProps = {
     draft: number
     onDraftChange: (value: number) => void
     onCommit: (value: number) => void
@@ -25,7 +25,7 @@ const round = (n: number) => Math.round(n * 10) / 10
 
 const isAdjustKey = (e: KeyboardEvent<HTMLInputElement>) => adjustKeys.has(e.key)
 
-export default function RatingSlider({ draft, onDraftChange, onCommit, onBegin, className }: RatingSliderProps) {
+export default function Slider({ draft, onDraftChange, onCommit, onBegin, className }: SliderProps) {
 
     const [active, setActive] = useState(false)
 

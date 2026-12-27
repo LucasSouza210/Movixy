@@ -1,8 +1,8 @@
-import { useTranslate } from "../../../../translations/Translations"
 import useUserRating, { type RatingTarget } from "../../../../hooks/data/useUserRating"
+import Info from "./components/info/Info"
 import RemoveRating from "../../buttons/RemoveRating"
-import RatingSlider from "./components/RatingSlider"
-import RatingBadge from "./components/RatingBadge"
+import Slider from "./components/Slider"
+import RatingBadge from "./components/Badge"
 
 type RatingPanelTheme = "card" | "overlay"
 
@@ -41,8 +41,6 @@ const themes: Record<RatingPanelTheme, ThemeClassNames> = {
 
 export default function RatingPanel({ target, theme = "card" }: RatingPanelProps) {
 
-    const { line } = useTranslate()
-
     const { draft, setDraft, hasRating, commit, canRate, requireRateLogin } = useUserRating(target)
 
     const styles = themes[theme]
@@ -59,16 +57,9 @@ export default function RatingPanel({ target, theme = "card" }: RatingPanelProps
                 canRate && theme === "card" &&
                 <RemoveRating {...removeProps} defaultStyle />
             }
-            <div className="flex flex-col gap-1.5 sm:gap-1.75 md:gap-2 lg:gap-1.5 xl:gap-1.75 2xl:gap-2">
-                <p className={`font-medium text-sm sm:text-base md:text-lg lg:text-xs xl:text-sm 2xl:text-base tracking-wider text-title ${styles.title}`}>
-                    {line('userRatingTitle')}
-                </p>
-                <p className={`font-medium text-xs sm:text-sm md:text-base lg:text-[10px] xl:text-xs 2xl:text-sm tracking-wider text-default ${styles.description}`}>
-                    {line('ratingSlider')}
-                </p>
-            </div>
+            <Info titleClassName={styles.title} subtitleClassName={styles.description} />
             <div className={`w-full flex items-center gap-4 sm:gap-5 md:gap-6 lg:gap-4 xl:gap-5 2xl:gap-6 ${styles.row}`}>
-                <RatingSlider draft={draft} onDraftChange={setDraft} onCommit={commit} onBegin={requireRateLogin} className={styles.slider} />
+                <Slider draft={draft} onDraftChange={setDraft} onCommit={commit} onBegin={requireRateLogin} className={styles.slider} />
                 <div className="flex items-center lg:gap-2 xl:gap-2.5 2xl:gap-3">
                     <RatingBadge rating={hasRating ? draft : null} className={styles.badge} />
                     {
