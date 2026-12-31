@@ -22,7 +22,7 @@ type ThemeClassNames = {
 
 const themes: Record<RatingPanelTheme, ThemeClassNames> = {
     card: {
-        container: "w-full flex flex-col gap-4 sm:gap-4.5 md:gap-5 lg:gap-4 xl:gap-4.5 2xl:gap-5 lg:col-span-3 relative border rounded-[20px] sm:rounded-[22px] md:rounded-3xl lg:rounded-[14px] xl:rounded-[17px] 2xl:rounded-[20px] p-6 sm:p-7 md:p-8 lg:p-5 xl:p-6 2xl:p-7 bg-default border-default",
+        container: "w-full flex flex-col gap-4 sm:gap-4.5 md:gap-5 lg:gap-3 xl:gap-3.75 2xl:gap-4.5 lg:col-span-3 relative border rounded-[20px] sm:rounded-[22px] md:rounded-3xl lg:rounded-[14px] xl:rounded-[17px] 2xl:rounded-[20px] p-6 sm:p-7 md:p-8 lg:p-5 xl:p-6 2xl:p-7 bg-default border-default",
         row: "justify-between",
         slider: "",
         badge: "",
@@ -30,7 +30,7 @@ const themes: Record<RatingPanelTheme, ThemeClassNames> = {
         description: ""
     },
     overlay: {
-        container: "w-full flex flex-col justify-center p-6 sm:p-7 md:p-8 lg:p-0 gap-4 sm:gap-4.5 md:gap-5 lg:gap-4 xl:gap-4.5 2xl:gap-5 relative border-t lg:border-none shrink-0 bg-transparent border-default",
+        container: "w-full flex flex-col justify-center p-6 sm:p-7 md:p-8 lg:p-0 gap-4 sm:gap-4.5 md:gap-5 lg:gap-3 xl:gap-4.5 2xl:gap-5 relative border-t lg:border-none shrink-0 bg-transparent border-default",
         row: "",
         slider: "lg:w-3/5 lg:bg-zinc-900/50 lg:border-zinc-700/60",
         badge: "lg:bg-zinc-900/50 lg:border-zinc-700/60 lg:text-zinc-300",
